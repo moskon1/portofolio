@@ -68,6 +68,15 @@ const projects = [
     tech: ["React", "TypeScript", "PWA", "Responsive Design"],
     outcome: "Delivered a fast, installable and mobile-friendly discovery experience with clear regional navigation and multilingual content.",
     link: "https://rovista.ro/"
+  },
+  {
+    title: "La Favela RP",
+    category: "Full-Stack FiveM Roleplay Platform",
+    image: "https://lafavela.ro/img/img_30.png",
+    description: "A full-stack FiveM roleplay platform with a bilingual website, database-backed systems, and custom Lua server scripts.",
+    tech: ["Next.js", "TypeScript", "Lua", "SQL", "FiveM"],
+    outcome: "Built the website, server systems, and database persistence as one integrated experience for the La Favela community.",
+    link: "https://lafavela.ro/"
   }
   // {
   //   title: "Royal Dice",
@@ -92,6 +101,7 @@ export default function Portfolio() {
     t('Experiență gamificată pe Solana care oferă utilitate colecțiilor NFT.', projects[4].description, 'Gamifiziertes Solana-Erlebnis mit Nutzen für NFT-Sammlungen.', 'Spillbasert Solana-opplevelse som gir nytte til NFT-samlinger.'),
     t('Aplicație web de producție cu un flux simplu și o experiență intuitivă.', projects[5].description, 'Produktionsreife Webanwendung mit klarem Ablauf und intuitiver Bedienung.', 'Produksjonsklar webapplikasjon med enkel flyt og intuitiv brukeropplevelse.'),
     t('Ghid de calatorie independent pentru descoperirea Romaniei prin atractii atent selectate, regiuni, context practic si locuri salvate.', projects[6].description, 'Unabhangiger zweisprachiger Reisefuhrer zur Entdeckung Rumaniens mit ausgewahlten Sehenswurdigkeiten, Regionen und praktischen Informationen.', 'Uavhengig tospraklig reiseguide for a oppdage Romania gjennom utvalgte attraksjoner, regioner og praktisk informasjon.'),
+    t('Platformă FiveM full-stack, cu website bilingv, sisteme conectate la baza de date și scripturi Lua personalizate pentru server.', projects[7].description, 'Eine Full-Stack-FiveM-Rollenspielplattform mit zweisprachiger Website, datenbankgestützten Systemen und individuellen Lua-Server-Skripten.', 'En fullstack FiveM-rollespillplattform med tospråklig nettside, databasedrevne systemer og tilpassede Lua-skript for serveren.'),
   ];
   const outcomes = [
     t('Un demo reutilizabil, pregătit pentru personalizarea fiecărui client.', projects[0].outcome, 'Eine wiederverwendbare, kundenspezifisch anpassbare Demo.', 'En gjenbrukbar demo som kan tilpasses hver kunde.'),
@@ -101,6 +111,7 @@ export default function Portfolio() {
     t('Integrare cu numeroase colecții NFT și retenție crescută.', projects[4].outcome, 'Integration zahlreicher NFT-Sammlungen mit hoher Nutzerbindung.', 'Integrasjon med mange NFT-samlinger og høy brukerbevaring.'),
     t('Experiență stabilă, rapidă și optimizată pentru utilizarea zilnică.', projects[5].outcome, 'Stabiles, schnelles Erlebnis für den täglichen Einsatz.', 'Stabil og rask opplevelse optimalisert for daglig bruk.'),
     t('Experienta rapida, instalabila si optimizata pentru mobil, cu navigare clara pe regiuni si continut multilingv.', projects[6].outcome, 'Schnelles, installierbares und mobilfreundliches Erlebnis mit klarer regionaler Navigation und mehrsprachigen Inhalten.', 'Rask, installerbar og mobilvennlig opplevelse med tydelig regional navigasjon og flerspraklig innhold.'),
+    t('Website-ul, sistemele serverului și persistența datelor au fost dezvoltate ca o experiență integrată pentru comunitatea La Favela.', projects[7].outcome, 'Website, Serversysteme und Datenbankpersistenz wurden als integriertes Erlebnis für die La-Favela-Community umgesetzt.', 'Nettstedet, serversystemene og databaselagringen ble utviklet som en integrert opplevelse for La Favela-fellesskapet.'),
   ];
   return (
     <div className="pt-20 bg-slate-950">
@@ -130,7 +141,7 @@ export default function Portfolio() {
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12">
-            {[6, 0, 1, 2, 3, 4, 5].map((idx) => {
+            {[7, 6, 0, 1, 2, 3, 4, 5].map((idx) => {
               const project = projects[idx];
               return (
               <motion.div

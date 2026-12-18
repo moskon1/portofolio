@@ -1,7 +1,7 @@
 'use client';
 
 import { AnimatePresence, motion } from 'motion/react';
-import { ArrowLeft, ArrowRight, ChevronDown, MessageCircle } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronDown } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import Link from '@/src/components/LocalizedLink';
 import { localize, useLocale } from '@/src/lib/i18n';
@@ -34,6 +34,12 @@ const techStack: { name: string; logo: string; invert?: boolean }[] = [
 ];
 
 const portfolioPreview = [
+  {
+    title: "La Favela RP",
+    category: "Full-Stack FiveM Roleplay Platform",
+    image: "https://lafavela.ro/img/img_30.png",
+    link: "https://lafavela.ro/",
+  },
   {
     title: "RoVista",
     category: "Romania Travel Guide",
@@ -83,6 +89,7 @@ const portfolioPreview = [
 ];
 
 const heroShowcaseProjects = [
+  { title: 'La Favela RP', image: 'https://lafavela.ro/img/img_30.png', url: 'lafavela.ro' },
   { title: 'RoVista', image: '/rovista-preview.png', url: 'rovista.ro' },
   { title: 'Hospitality Demo', image: '/hospitality.jpg', url: 'nodestack.pro/demos/hospitality' },
   { title: 'ProArt Studio', image: 'https://proartstudio.ro/about-800.webp', url: 'proartstudio.ro' },
@@ -91,7 +98,6 @@ const heroShowcaseProjects = [
 export default function Home() {
   const { locale } = useLocale();
   const t = (ro: string, en: string, de: string, no: string) => localize(locale, { ro, en, de, no });
-  const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '40700000000';
   const stackCarousel = useRef<HTMLDivElement>(null);
   const servicesCarousel = useRef<HTMLDivElement>(null);
   const [heroProjectIndex, setHeroProjectIndex] = useState(0);
@@ -320,15 +326,6 @@ export default function Home() {
             >
               {t('Contactează-ne', 'Get In Touch', 'Kontakt aufnehmen', 'Ta kontakt')}
             </Link>
-            <a
-              href={`https://wa.me/${whatsappNumber}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center bg-white/10 text-white px-10 py-4 rounded-xl font-bold text-xl hover:bg-white/20 transition-all border border-white/20"
-            >
-              <MessageCircle className="mr-2 h-5 w-5" />
-              {t('Scrie-ne pe WhatsApp', 'WhatsApp Us', 'WhatsApp-Nachricht', 'Kontakt oss på WhatsApp')}
-            </a>
           </div>
         </div>
       </section>
